@@ -7,7 +7,7 @@
 	<parent>
 		<groupId>software.xdev</groupId>
 		<artifactId>demos</artifactId>
-		<version>4.0.3-SNAPSHOT</version>
+		<version>4.0.3</version>
 	</parent>
 
 	<artifactId>vaadin-grid-filter-demo</artifactId>
