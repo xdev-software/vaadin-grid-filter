@@ -35,6 +35,10 @@ When the release is finished do the following:
 * Merge the auto-generated PR (with the incremented version number) back into the `develop`
 * Ensure that [Vaadin Directory](https://vaadin.com/directory/) syncs the update and maybe update the component / version there
 
+### Publishing locally
+
+Can be done using `mvn install -T2C -DskipTests -P publish -Dgpg.skip`
+
 ### Release failures
 
 There are 2 modes of release failure:
