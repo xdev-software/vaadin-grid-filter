@@ -6,32 +6,20 @@
 
 	<parent>
 		<groupId>software.xdev</groupId>
-		<artifactId>vaadin-grid-filter-root</artifactId>
+		<artifactId>demos</artifactId>
 		<version>4.0.3-SNAPSHOT</version>
 	</parent>
 
 	<artifactId>vaadin-grid-filter-demo</artifactId>
-	<version>4.0.3-SNAPSHOT</version>
 	<packaging>jar</packaging>
 
-	<organization>
-		<name>XDEV Software</name>
-		<url>https://xdev.software</url>
-	</organization>
-
 	<properties>
-		<javaVersion>21</javaVersion>
-		<maven.compiler.release>${javaVersion}</maven.compiler.release>
-
-		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-
 		<mainClass>software.xdev.vaadin.Application</mainClass>
 
 		<!-- Dependency-Versions -->
-		<vaadin.version>25.2.3</vaadin.version>
+		<vaadin.version>25.3.10</vaadin.version>
 
-		<org.springframework.boot.version>4.1.0</org.springframework.boot.version>
+		<org.springframework.boot.version>4.2.0</org.springframework.boot.version>
 	</properties>
 
 	<dependencyManagement>
@@ -81,6 +69,10 @@
 				<exclusion>
 					<groupId>com.vaadin</groupId>
 					<artifactId>copilot</artifactId>
+				</exclusion>
+				<exclusion>
+					<groupId>com.vaadin</groupId>
+					<artifactId>flow-devloop-daemon</artifactId>
 				</exclusion>
 			</exclusions>
 		</dependency>
@@ -157,17 +149,6 @@
 						<package>esbuild</package>
 						<package>@vaadin/vaadin-usage-statistics</package>
 					</excludePostinstallPackages>
-				</configuration>
-			</plugin>
-			<plugin>
-				<groupId>org.apache.maven.plugins</groupId>
-				<artifactId>maven-compiler-plugin</artifactId>
-				<version>3.15.0</version>
-				<configuration>
-					<release>${maven.compiler.release}</release>
-					<compilerArgs>
-						<arg>-proc:none</arg>
-					</compilerArgs>
 				</configuration>
 			</plugin>
 		</plugins>

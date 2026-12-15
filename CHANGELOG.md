@@ -1,3 +1,8 @@
+# 4.0.3
+* Update to Vaadin 25.3
+* Internal restructuring
+* Updated dependencies
+
 # 4.0.2
 * Update to Vaadin 25.2
 * Migrated resources from deprecated location
