@@ -79,7 +79,7 @@
 
 		<dependency>
 			<groupId>software.xdev</groupId>
-			<artifactId>template-placeholder</artifactId>
+			<artifactId>vaadin-grid-filter</artifactId>
 			<version>${project.version}</version>
 		</dependency>
 
