@@ -32,7 +32,7 @@
 		<connection>scm:git:https://github.com/xdev-software/vaadin-grid-filter.git</connection>
 	</scm>
 
-	<inceptionYear>2026</inceptionYear>
+	<inceptionYear>2024</inceptionYear>
 
 	<organization>
 		<name>XDEV Software</name>
